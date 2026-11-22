@@ -1,0 +1,7 @@
+stack,mjd_first,mjd_last,n_obs,exposure_s,src_counts,expected_bkg_counts,detected,level_cps,level_kind,pct_of_2022_return
+G1_first_outburst_2019,58383.69,58799.98,128,166082,15070,153.9,True,0.09971,rate,757.0
+G3_second_outburst_2022,59585.36,59913.69,36,63339,806,54.6,True,0.013171,rate,100.0
+baseline_2024,60484.90,60662.09,9,11305,20,15.5,False,0.002040,ul3,15.5
+window_1sigma_2025,60844.02,60893.66,5,4717,1,2.7,False,0.001642,ul3,12.5
+window_2sigma_2025,60759.05,60938.26,11,18560,16,19.1,False,0.000840,ul3,6.4
+after_window_2025_2026,60997.52,61311.68,3,2178,3,1.4,False,0.005330,ul3,40.5
