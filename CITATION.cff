@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AT2018fyk's predicted third X-ray return did not arrive in 2025"
+abstract: "A star thought to orbit a supermassive black hole every 3.6 years was forecast to light up again in mid-2025. In a pre-registered test of public Swift data, the predicted window holds no X-rays, down to 6.4% of the level of the previous return. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/at2018fyk-return"
+url: "https://www.munimtech.com/research/at2018fyk-third-return-missing"
+keywords:
+  - "Forecast"
+  - "Negative result"
+  - "Pre-registered"
+  - "Space"
+references:
+  - type: article
+    title: "AT2018fyk's predicted third X-ray return did not arrive in 2025"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/at2018fyk-third-return-missing"
